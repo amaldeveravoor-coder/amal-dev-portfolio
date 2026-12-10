@@ -3,141 +3,130 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0a0a0a">
+  <meta name="theme-color" content="#080808">
   <meta name="description" content="Amal Dev — Digital Marketer, Creative Storyteller and Content Creator.">
-  <title>Amal Dev — Creative Storyteller</title>
+  <title>Amal Dev — Stories that connect</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="loader" aria-label="Loading">
-    <div class="loader-inner">
-      <p class="loader-kicker">A FILM BY</p>
-      <div class="loader-name">AMAL DEV<span>®</span></div>
-      <div class="loader-track"><i></i></div>
-    </div>
+  <div class="loader" aria-hidden="true">
+    <p>AMAL DEV</p>
+    <div class="loader-line"><span></span></div>
   </div>
-
   <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span></span></div>
   <div class="cursor" aria-hidden="true"><span>VIEW</span></div>
-  <div class="progress" aria-hidden="true"><i></i></div>
 
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Amal Dev home">
+    <a class="brand" href="#top" aria-label="Amal Dev, back to top">
       <span class="brand-mark">AD</span>
-      <span class="brand-name">AMAL DEV<small>CREATIVE DIRECTOR</small></span>
+      <span class="brand-name">AMAL DEV<small>DIGITAL CREATIVE</small></span>
     </a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
       <span></span><span></span>
     </button>
-    <nav class="nav" aria-label="Primary navigation">
-      <a href="#about">01 <span>ABOUT</span></a>
-      <a href="#expertise">02 <span>EXPERTISE</span></a>
-      <a href="#work">03 <span>WORK</span></a>
-      <a href="#vision">04 <span>VISION</span></a>
-      <a class="nav-contact" href="#contact">LET’S TALK <b>↗</b></a>
+    <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+      <a href="#about"><small>01</small> About</a>
+      <a href="#expertise"><small>02</small> Expertise</a>
+      <a href="#work"><small>03</small> Work</a>
+      <a href="#vision"><small>04</small> Vision</a>
+      <a class="nav-contact" href="#contact">Let's talk <b>↗</b></a>
     </nav>
   </header>
 
   <main id="top">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-media"></div>
-      <div class="hero-vignette"></div>
-      <div class="hero-noise"></div>
+      <div class="hero-media" role="img" aria-label="Cinematic silhouette at sunset"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-frame frame-left"></div>
+      <div class="hero-frame frame-right"></div>
 
       <div class="hero-meta mono">
         <span>PORTFOLIO / 2026</span>
-        <span class="hero-location">KERALA, INDIA <i></i></span>
+        <span>KERALA, INDIA <i></i></span>
       </div>
 
       <div class="hero-content">
-        <p class="hero-overline reveal">DIGITAL MARKETING <span>×</span> CREATIVE STORYTELLING</p>
+        <p class="hero-overline reveal">DIGITAL MARKETER <span>×</span> CREATIVE STORYTELLER <span>×</span> CONTENT CREATOR</p>
         <h1 id="hero-title" class="hero-title" aria-label="Amal Dev">
           <span class="title-line"><span>AMAL</span></span>
-          <span class="title-line title-line-bottom"><span>DEV<i>.</i></span></span>
+          <span class="title-line"><span>DEV<i>.</i></span></span>
         </h1>
         <div class="hero-footer reveal">
           <p>Stories that connect.<br><em>Creativity that converts.</em></p>
-          <a class="scroll-link" href="#about">
+          <a class="scroll-link" href="#about" aria-label="Explore the story">
             <span class="scroll-ring"><i></i></span>
             <span>EXPLORE<br>THE STORY</span>
           </a>
-          <p class="hero-credit mono">DIRECTED BY<br>AMAL DEV</p>
+          <p class="hero-credit mono">A PERSONAL<br>STORY IN FRAME</p>
         </div>
       </div>
-
-      <div class="frame-lines" aria-hidden="true"><i></i><i></i></div>
     </section>
 
-    <section class="manifesto section-pad" id="about">
+    <section class="about section-pad" id="about">
       <div class="section-label mono reveal"><span>01</span><p>THE STORY SO FAR</p><b>ABOUT</b></div>
-      <div class="manifesto-grid">
-        <h2 class="manifesto-title reveal">IDEAS INTO<br><em>EMOTION.</em></h2>
-        <div class="manifesto-copy reveal">
-          <p class="lead">I’m Amal Dev — a digital marketing enthusiast, creative storyteller and content creator drawn to the details that make people feel something.</p>
-          <p>I blend audience insight, visual thinking and cinematic craft to shape stories that are clear, memorable and made to matter.</p>
-          <a class="text-link" href="#expertise">DISCOVER MY APPROACH <span>↘</span></a>
+      <div class="about-grid">
+        <h2 class="reveal">THE PERSON<br>BEHIND THE <em>STORIES.</em></h2>
+        <div class="about-copy reveal">
+          <p class="lead">I am Amal Dev, a digital marketing enthusiast and creative storyteller.</p>
+          <p>I believe every brand has a story worth telling. My passion is transforming ideas into meaningful digital experiences through creativity, strategy and storytelling.</p>
+          <a class="text-link" href="#expertise">DISCOVER MY CRAFT <span>↘</span></a>
         </div>
       </div>
-
-      <div class="portrait-wrap reveal">
-        <div class="portrait" role="img" aria-label="Cinematic portrait composition"></div>
-        <div class="portrait-caption mono"><span>FRAME 001</span><span>THE CREATIVE PROCESS</span></div>
-        <p class="portrait-side mono">VISION / STORY / FEELING</p>
-      </div>
+      <figure class="portrait reveal">
+        <div class="portrait-image" role="img" aria-label="Editorial portrait placeholder"></div>
+        <figcaption class="mono"><span>FRAME 001</span><span>THE CREATIVE PROCESS</span></figcaption>
+      </figure>
     </section>
 
     <section class="expertise section-pad" id="expertise">
       <div class="section-label mono reveal"><span>02</span><p>THE CRAFT</p><b>EXPERTISE</b></div>
-      <div class="expertise-intro">
+      <div class="expertise-grid">
         <h2 class="reveal">STRATEGY.<br><em>STORY.</em><br>IMPACT.</h2>
-        <p class="reveal">A curious, hands-on approach to digital ideas — balancing analytical thinking with an instinct for what moves people.</p>
+        <p class="reveal">A thoughtful approach to digital ideas — balancing audience insight with an instinct for what moves people.</p>
       </div>
-
       <div class="skill-list">
-        <article class="skill reveal"><span class="skill-index mono">01</span><h3>Digital Marketing</h3><p>Campaign thinking &amp; digital strategy</p><i>↗</i></article>
-        <article class="skill reveal"><span class="skill-index mono">02</span><h3>Search Engine Optimization</h3><p>Discoverability &amp; organic growth</p><i>↗</i></article>
-        <article class="skill reveal"><span class="skill-index mono">03</span><h3>Social Media Marketing</h3><p>Community, culture &amp; conversation</p><i>↗</i></article>
-        <article class="skill reveal"><span class="skill-index mono">04</span><h3>Content Creation</h3><p>Ideas, writing &amp; visual direction</p><i>↗</i></article>
-        <article class="skill reveal"><span class="skill-index mono">05</span><h3>Video Editing</h3><p>Rhythm, pacing &amp; post-production</p><i>↗</i></article>
-        <article class="skill reveal"><span class="skill-index mono">06</span><h3>Creative Strategy</h3><p>Concepts rooted in purpose</p><i>↗</i></article>
-        <article class="skill reveal"><span class="skill-index mono">07</span><h3>Brand Storytelling</h3><p>Distinctive narratives &amp; identity</p><i>↗</i></article>
+        <article class="skill reveal"><span class="mono">01</span><h3>Digital Marketing</h3><p>Campaign thinking &amp; strategy</p><i>↗</i></article>
+        <article class="skill reveal"><span class="mono">02</span><h3>Search Engine Optimization (SEO)</h3><p>Discoverability &amp; organic reach</p><i>↗</i></article>
+        <article class="skill reveal"><span class="mono">03</span><h3>Social Media Marketing</h3><p>Community, culture &amp; conversation</p><i>↗</i></article>
+        <article class="skill reveal"><span class="mono">04</span><h3>Content Creation</h3><p>Ideas, writing &amp; visual direction</p><i>↗</i></article>
+        <article class="skill reveal"><span class="mono">05</span><h3>Video Editing</h3><p>Rhythm, pacing &amp; post-production</p><i>↗</i></article>
+        <article class="skill reveal"><span class="mono">06</span><h3>Creative Strategy</h3><p>Concepts rooted in purpose</p><i>↗</i></article>
+        <article class="skill reveal"><span class="mono">07</span><h3>Brand Storytelling</h3><p>Distinctive narratives &amp; identity</p><i>↗</i></article>
       </div>
     </section>
 
     <section class="work section-pad" id="work">
       <div class="section-label mono reveal"><span>03</span><p>SELECTED FRAMES</p><b>WORK</b></div>
       <div class="work-heading">
-        <h2 class="reveal">MADE WITH<br><em>INTENTION.</em></h2>
-        <p class="reveal">A series of concept studies exploring visual language, digital presence and the craft of motion.</p>
+        <h2 class="reveal">SELECTED <em>WORKS.</em></h2>
+        <p class="reveal">Concept studies exploring visual language, digital presence and the craft of motion.</p>
       </div>
-
       <div class="project-grid">
         <article class="project project-featured reveal" tabindex="0">
           <div class="project-image visual-one">
             <span class="project-tag mono">CONCEPT / 001</span>
             <span class="project-mark">FRAME<br>THE<br>FEELING.</span>
-            <span class="project-action">VIEW STORY ↗</span>
+            <span class="project-action">VIEW PROJECT ↗</span>
           </div>
           <div class="project-info"><div><p class="mono">VISUAL STORYTELLING</p><h3>Light, Mood &amp; Meaning</h3></div><span>01</span></div>
         </article>
-
         <article class="project reveal" tabindex="0">
           <div class="project-image visual-two">
             <span class="project-tag mono">CONCEPT / 002</span>
             <span class="project-mark small">DIGITAL<br>MATTERS.</span>
-            <span class="project-action">VIEW STORY ↗</span>
+            <span class="project-action">VIEW PROJECT ↗</span>
           </div>
           <div class="project-info"><div><p class="mono">BRAND CONCEPT</p><h3>Presence with Purpose</h3></div><span>02</span></div>
         </article>
-
         <article class="project reveal" tabindex="0">
           <div class="project-image visual-three">
             <span class="project-tag mono">EXPERIMENT / 003</span>
             <span class="project-mark small">MOTION<br>STUDY</span>
-            <span class="project-action">VIEW STORY ↗</span>
+            <span class="project-action">VIEW PROJECT ↗</span>
           </div>
           <div class="project-info"><div><p class="mono">VIDEO EXPLORATION</p><h3>Finding the Rhythm</h3></div><span>03</span></div>
         </article>
@@ -145,15 +134,15 @@
     </section>
 
     <section class="vision" id="vision">
-      <div class="vision-media"></div>
+      <div class="vision-media" role="img" aria-label="A cinematic film camera scene"></div>
       <div class="vision-shade"></div>
       <div class="vision-content section-pad">
         <div class="section-label mono reveal"><span>04</span><p>THE NEXT FRAME</p><b>VISION</b></div>
         <p class="vision-kicker reveal">A LOVE FOR THE LANGUAGE OF CINEMA</p>
         <h2 class="reveal">BEYOND<br>MARKETING.<br><em>INTO CINEMA.</em></h2>
         <div class="vision-copy reveal">
-          <p>From the first idea to the final frame, I’m fascinated by visual storytelling, cinematography and the craft that turns a moment into memory.</p>
-          <a class="text-link light" href="#contact">LET’S MAKE SOMETHING <span>↘</span></a>
+          <p>My passion for filmmaking, visual storytelling, cinematography and film direction lives where an idea becomes a feeling — from the first frame to the final cut.</p>
+          <a class="text-link light" href="#contact">LET'S MAKE SOMETHING <span>↘</span></a>
         </div>
       </div>
     </section>
@@ -161,22 +150,27 @@
     <section class="contact section-pad" id="contact">
       <div class="section-label mono reveal"><span>05</span><p>THE END, OR THE BEGINNING</p><b>CONTACT</b></div>
       <p class="contact-kicker reveal">HAVE A STORY IN MIND?</p>
-      <h2 class="reveal">LET’S CREATE<br><em>WHAT’S NEXT.</em></h2>
+      <h2 class="reveal">LET'S CREATE<br><em>SOMETHING MEANINGFUL.</em></h2>
       <a class="contact-link reveal" href="mailto:YOUR_EMAIL@example.com">
         <span>START A CONVERSATION</span><i>↗</i>
       </a>
-      <div class="contact-footer">
-        <p>Great work begins with a simple hello.</p>
-        <div class="socials mono"><a href="#" aria-label="Instagram profile">INSTAGRAM ↗</a><a href="#" aria-label="LinkedIn profile">LINKEDIN ↗</a><a href="mailto:YOUR_EMAIL@example.com">EMAIL ↗</a></div>
+      <div class="contact-footer reveal">
+        <p>Every great story starts with an idea.<br><em>Let’s create yours.</em></p>
+        <div class="socials mono">
+          <a href="#" aria-label="Instagram profile placeholder">INSTAGRAM ↗</a>
+          <a href="#" aria-label="LinkedIn profile placeholder">LINKEDIN ↗</a>
+          <a href="mailto:YOUR_EMAIL@example.com">EMAIL ↗</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer mono">
-    <a class="brand footer-brand" href="#top"><span class="brand-mark">AD</span><span>AMAL DEV®</span></a>
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">AD</span><span>AMAL DEV</span></a>
     <span>© 2026 / ALL RIGHTS RESERVED</span>
     <a href="#top">BACK TO TOP ↑</a>
   </footer>
+
   <script src="script.js"></script>
 </body>
 </html>

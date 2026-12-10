@@ -1,17 +1,17 @@
 const loader = document.querySelector('.loader');
 
 window.addEventListener('load', () => {
-  window.setTimeout(() => loader?.classList.add('done'), 1100);
+  window.setTimeout(() => loader?.classList.add('done'), 900);
 });
 
-const revealObserver = new IntersectionObserver((entries) => {
+const revealObserver = new IntersectionObserver((entries, observer) => {
   entries.forEach((entry) => {
     if (entry.isIntersecting) {
       entry.target.classList.add('visible');
-      revealObserver.unobserve(entry.target);
+      observer.unobserve(entry.target);
     }
   });
-}, { threshold: 0.12 });
+}, { threshold: 0.12, rootMargin: '0px 0px -35px' });
 
 document.querySelectorAll('.reveal').forEach((element) => revealObserver.observe(element));
 
@@ -35,7 +35,7 @@ nav?.querySelectorAll('a').forEach((link) => {
   });
 });
 
-const progress = document.querySelector('.progress i');
+const progress = document.querySelector('.progress span');
 const updateProgress = () => {
   const scrollable = document.documentElement.scrollHeight - window.innerHeight;
   const ratio = scrollable > 0 ? window.scrollY / scrollable : 0;
@@ -60,6 +60,16 @@ if (window.matchMedia('(pointer: fine)').matches) {
 const heroMedia = document.querySelector('.hero-media');
 window.addEventListener('scroll', () => {
   if (!heroMedia || window.innerWidth < 700) return;
-  const offset = Math.min(window.scrollY * 0.18, 120);
+  const offset = Math.min(window.scrollY * 0.15, 110);
   heroMedia.style.backgroundPosition = `center calc(58% + ${offset}px)`;
+}, { passive: true });
+
+const portrait = document.querySelector('.portrait-image');
+window.addEventListener('scroll', () => {
+  if (!portrait || window.innerWidth < 700) return;
+  const rect = portrait.parentElement.getBoundingClientRect();
+  if (rect.bottom >= 0 && rect.top <= window.innerHeight) {
+    const movement = (rect.top + rect.height * 0.5 - window.innerHeight * 0.5) * -0.035;
+    portrait.style.backgroundPosition = `center calc(34% + ${movement}px)`;
+  }
 }, { passive: true });
